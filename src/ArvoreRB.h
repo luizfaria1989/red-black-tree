@@ -62,6 +62,11 @@ public:
     NoArvore* Buscar(int matricula) {
         return BuscarRecursivo(raiz, matricula);
     }
+    std::vector<Aluno> ListarEmOrdem() {
+        std::vector<Aluno> lista;
+        InOrdem(raiz, lista);
+        return lista;
+    }
 
 private:
     NoArvore* NIL;
@@ -104,6 +109,12 @@ private:
             return BuscarRecursivo(no_atual->no_esquerda, matricula);
         else
             return BuscarRecursivo(no_atual->no_direita, matricula);
+    }
+    void InOrdem(NoArvore* no_atual, std::vector<Aluno>& lista) {
+        if (no_atual == NIL) return;
+        InOrdem(no_atual->no_esquerda, lista);
+        lista.push_back(no_atual->aluno);
+        InOrdem(no_atual->no_direita, lista);
     }
 
     // --- Rotações ---

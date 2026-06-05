@@ -34,6 +34,31 @@ int main() {
     }
     std::cout << "Insercao concluida.\n";
 
+
+    // ─── Amostra da lista inserida ────────────────────────────────
+    std::vector<Aluno> lista = arvore.ListarEmOrdem();
+    int total = lista.size();
+
+    std::cout << "\n  Lista de alunos (ordenada por matricula)\n";
+    std::cout << "  " << std::string(40, '-') << "\n";
+
+    std::cout << "  Primeiros 10:\n";
+    for (int i = 0; i < 10 && i < total; i++)
+        std::cout << "    [" << lista[i].GetMatricula() << "] "
+                  << lista[i].GetNome() << " — "
+                  << lista[i].GetCurso() << "\n";
+
+    std::cout << "  ...\n";
+
+    std::cout << "  Ultimos 10:\n";
+    int inicio_tail = std::max(10, total - 10);
+    for (int i = inicio_tail; i < total; i++)
+        std::cout << "    [" << lista[i].GetMatricula() << "] "
+                  << lista[i].GetNome() << " — "
+                  << lista[i].GetCurso() << "\n";
+
+    std::cout << "  " << std::string(40, '-') << "\n";
+
     // ─── Busca ────────────────────────────────────────────────────
     int matricula_busca;
     std::cout << "\nDigite a matricula para buscar: ";
