@@ -59,6 +59,9 @@ public:
     NoArvore* GetRaiz() const {
         return raiz == NIL ? nullptr : raiz;
     }
+    NoArvore* Buscar(int matricula) {
+        return BuscarRecursivo(raiz, matricula);
+    }
 
 private:
     NoArvore* NIL;
@@ -89,6 +92,18 @@ private:
     NoArvore* GetTio(NoArvore* n) {
         NoArvore* p = GetPai(n);
         return GetIrmao(p);
+    }
+    NoArvore* BuscarRecursivo(NoArvore* no_atual, int matricula) {
+        if (no_atual == NIL)
+            return nullptr;
+
+        if (matricula == no_atual->aluno.GetMatricula())
+            return no_atual;
+
+        if (matricula < no_atual->aluno.GetMatricula())
+            return BuscarRecursivo(no_atual->no_esquerda, matricula);
+        else
+            return BuscarRecursivo(no_atual->no_direita, matricula);
     }
 
     // --- Rotações ---
