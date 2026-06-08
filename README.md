@@ -24,10 +24,29 @@ usuário, insere todos na árvore e permite buscar qualquer aluno pela
 matrícula, medindo o tempo de busca com precisão de milissegundos.
 
 ## Vídeo de Apresentação
-
+https://www.youtube.com/watch?v=aDPKwDFiUbM
 ...
 
 ## Screenshots
+
+### Classe Aluno
+![Classe Aluno](screenshots/Classe_Aluno.png)
+
+### Nó da Árvore
+![Nó da árvore](screenshots/noArvore.png)
+
+### Árvore Red-Black
+![Árvore Red-Black](screenshots/ArvoreRB.png)
+
+### Gerador de Alunos
+![Gerador de alunos](screenshots/GeradorAlunos.png)
+
+### Performer Timer
+![Performer Timer](screenshots/performerTimer.png)
+
+### Programa Principal (main)
+![Programa principal](screenshots/maincpp.png)
+
 
 ...
 
