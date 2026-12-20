@@ -50,8 +50,8 @@ Build system: **CMake 3.26+**
 
 **1. Clone o repositório:**
 ```bash
-git clone https://github.com/luizfaria1989/G5_Arvore_EDA2-2026.1.git
-cd G5_Arvore_EDA2-2026.1
+git clone https://github.com/luizfaria1989/red-black-tree.git
+cd red-black-tree
 ```
 
 **2. Crie a pasta de build e compile:**
