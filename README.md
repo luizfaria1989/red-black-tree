@@ -1,17 +1,10 @@
-# G5_Arvore_EDA2-2026.1
+# Árvore Red-Black: registros de alunos
 
-# Arvore_RedBlack
+**Árvore Red-Black** auto-balanceada para armazenar e buscar registros de alunos, com inserção, busca e remoção em O(log n).
 
-Número da Lista: G5  
-Conteúdo da Disciplina: Árvore Red-Black
-
-## Alunos
-
-| Matrícula | Aluno |
-| -- | -- |
-| 23/1011696 | Luiz Guilherme Morais da Costa Faria |
-| 23/1030771 | Henrique F G Passos |
-
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+[![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=aDPKwDFiUbM)
 
 ## Sobre
 
@@ -22,10 +15,6 @@ auto-balanceada que garante busca, inserção e remoção em O(log n).
 O programa gera alunos aleatoriamente com a quantidade definida pelo
 usuário, insere todos na árvore e permite buscar qualquer aluno pela
 matrícula, medindo o tempo de busca com precisão de milissegundos.
-
-## Vídeo de Apresentação
-https://www.youtube.com/watch?v=aDPKwDFiUbM
-...
 
 ## Screenshots
 
@@ -47,9 +36,6 @@ https://www.youtube.com/watch?v=aDPKwDFiUbM
 ### Programa Principal (main)
 ![Programa principal](screenshots/maincpp.png)
 
-
-...
-
 ## Instalação
 
 Linguagem: **C++ 17**  
@@ -64,7 +50,7 @@ Build system: **CMake 3.26+**
 
 **1. Clone o repositório:**
 ```bash
-git clone https://github.com/eda2-2026/G5_Arvore_EDA2-2026.1.git
+git clone https://github.com/luizfaria1989/G5_Arvore_EDA2-2026.1.git
 cd G5_Arvore_EDA2-2026.1
 ```
 
@@ -82,3 +68,20 @@ cmake --build .
 ```
 
 **4. Informe a quantidade de alunos quando solicitado:**
+```
+Quantos alunos deseja inserir? (minimo 10): 1000
+```
+
+**5. Escolha uma matrícula da lista exibida e digite-a para buscar:**
+```
+Digite a matricula para buscar:
+```
+
+O programa mostra os dados do aluno encontrado (matrícula, nome, idade, sexo e curso) e o tempo da busca em milissegundos.
+
+## Contexto acadêmico
+
+Trabalho em dupla da disciplina **Estruturas de Dados e Algoritmos 2** (FCTE/UnB, 2026.1), no conteúdo de **Árvores**. O desenvolvimento aconteceu no repositório [`eda2-2026/G5_Arvore_EDA2-2026.1`](https://github.com/eda2-2026/G5_Arvore_EDA2-2026.1), da organização da disciplina; este repositório é um fork dele.
+
+**Autores**: Luiz Guilherme Morais da Costa Faria e Henrique F G Passos<br>
+**Apresentação em vídeo**: [https://www.youtube.com/watch?v=aDPKwDFiUbM](https://www.youtube.com/watch?v=aDPKwDFiUbM)
