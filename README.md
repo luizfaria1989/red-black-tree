@@ -6,6 +6,12 @@
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 [![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=aDPKwDFiUbM)
 
+## Destaques
+
+- **Balanceamento garantido:** rotações e recolorações mantêm a altura em no máximo 2·log₂(n+1), então busca, inserção e remoção ficam em O(log n) mesmo no pior caso.
+- **Nó sentinela NIL** no lugar de ponteiros nulos, o que simplifica os casos de rebalanceamento.
+- **Gerador de alunos aleatórios** e medição do tempo de busca em milissegundos.
+
 ## Sobre
 
 Este projeto implementa uma Árvore Red-Black para armazenar e buscar
